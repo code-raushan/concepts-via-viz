@@ -35,6 +35,7 @@ These instructions apply to every request to create, revise, extend, or review a
 10. **Verify before delivering.** Check the math, run the code, open the page in a browser, test the interactions at desktop and mobile widths, check the console, and scan for forbidden punctuation. A page that has not been opened is not finished.
 11. **Accuracy beats speed.** If a claim, derivation, library detail, or current state of the field cannot be verified, check a reliable source or leave it out. Never fill a gap with confident sounding text, and never present a vendor claim as an independent fact.
 12. **Remove filler.** No marketing language, no motivational fluff, no "in today's fast paced world", no long introductions before the first useful idea.
+13. **Preserve authorship and license.** This repository belongs to Raushan Kumar and is licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). Commercial reproduction, distribution, or adaptation is not permitted without prior written consent. Keep the root `LICENSE` file intact. Every visualization must show a footer credit to Raushan Kumar with a link to the license, and page metadata must name Raushan Kumar as author. Do not add third party material that conflicts with this license.
 
 ---
 
@@ -767,6 +768,8 @@ A visualization is ready only when every applicable item is true.
 **Delivery**
 
 - [ ] The file lives at `visualizations/<slug>/index.html`.
+- [ ] The page metadata names Raushan Kumar as author, and the footer shows the copyright notice and a link to the non-commercial license.
+- [ ] The root `LICENSE` file is intact, and new source files carry the copyright header or are clearly covered by it.
 - [ ] The final message gives the path, how to open the page, what it teaches, the primer labs and main interaction, the history and current snapshot date, and any testing caveat.
 
 ---

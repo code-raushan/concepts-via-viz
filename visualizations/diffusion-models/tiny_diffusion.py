@@ -1,4 +1,5 @@
 """A tiny diffusion model in 1D. Run: python3 tiny_diffusion.py"""
+# Copyright (c) 2026 Raushan Kumar. Non-commercial use only. See LICENSE.
 import math
 
 import torch

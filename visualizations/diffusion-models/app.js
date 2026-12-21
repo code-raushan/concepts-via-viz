@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Raushan Kumar. Non-commercial use only. See LICENSE.
 (() => {
   'use strict';
 
